@@ -1,0 +1,85 @@
+// Esto es un ejemplo para el el sintactico
+prueba (){
+    const nueve = 9;
+    const cero = 0;
+    var o = -1;
+    var dos = 2;
+    var cuatro = 4;
+    var uno = 1;
+    var seis = 6;
+    var a = 3;
+    var b = 1;
+    var tres;
+    
+    print(uno, "\n");
+    print(uno, " hola ", dos, "\n");
+    print("Escriba un numero: \n");
+    
+    read (tres);
+    
+    if (seis>dos){
+        print(seis, "\n");
+    }
+    if (tres>dos){
+        print(tres, "\n");
+    }
+    else {
+        print(uno, "\n");
+    }
+    tres = tres + uno;
+    print(tres, "\n");
+    
+    print("Hello", "\n");
+    
+    while(dos<nueve){
+    	print(dos, "\n");
+    	dos=dos+uno;
+    }
+    
+    print("Ana", "\n");
+    /*comprueba los operadores*/
+    do {
+    	print(cuatro, "\n");
+    	cuatro = cuatro - uno;
+    } while (cuatro!=cero);
+    
+    print("Maria", "\n");
+    
+    print(uno, " por ", cero, "\n");
+    uno = uno * cero;
+    print(uno, "\n");
+    
+    if (seis >= a){
+    	print(seis, " entre ", a, "\n");
+    	b = seis / a;
+    	print(b, "\n");
+    }
+    
+    if (a <= seis){
+    	print(seis, " mod ", a, "\n");
+    	seis = seis % a;
+    	print(seis, "\n");
+    }
+    
+    if (8!=5){
+    	cuatro = 5 - 8;
+    	print(cuatro, "\n");
+    }
+    
+    if (7>=7) {
+    	print("ANA", "\n");
+    }
+    
+    if (5<=5) {
+    	print("MARIA", "\n");
+    }
+    
+    if (6==6) {
+    	print("Ana Maria", "\n");
+    }
+    
+    o = nueve + o;
+    print(o, "\n");
+    
+    print("adios", "\n");
+}

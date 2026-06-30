@@ -1,0 +1,31 @@
+Token: 273,y,1
+Token: 261,=,1
+Token: 275,10,2
+Token: 260,;,1
+Token: 273,x_8x,4
+Token: 261,=,1
+Token: 273,x,1
+Token: 284,*,1
+Token: 273,y,1
+Token: 277,-,1
+Token: 275,5,1
+Token: 260,;,1
+Error del LEXICO en la linea 4; #&$
+Token: 273,w,1
+Token: 261,=,1
+Token: 277,-,1
+Token: 275,8,1
+Token: 276,+,1
+Token: 275,8,1
+Token: 260,;,1
+Token: 274,"PRUEBA \t cadena con \n",25
+Token: 260,;,1
+Token: 273,u,1
+Token: 261,=,1
+Token: 277,-,1
+Token: 275,5,1
+Token: 260,;,1
+Token: 273,h,1
+Token: 261,=,1
+Error, numero fuera de rango en la linea 13
+Token: 260,;,1

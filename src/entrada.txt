@@ -1,0 +1,13 @@
+// Esto es un ejemplo para el lexico
+y = 10;
+x_8x = x*y - 5;
+#&$
+w = -8 + 8;
+/* HOla */
+
+"PRUEBA \t cadena con \n";
+
+// VAYA POR DIOS
+
+u = -5;
+h = 25555555555555666666666666555555555555555555555555555555555;
